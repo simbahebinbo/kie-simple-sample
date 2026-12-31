@@ -17,7 +17,6 @@ public class ProcessTest {
 			KieSession kSession = kContainer.newKieSession("ksessionprocess");
 
 			// start a new process instance
-//			kSession.startProcess("com.examples.sample.processes.bpmn.hello");
 			kSession.startProcess("com.sample.bpmn.hello");
 		} catch (Throwable t) {
 			t.printStackTrace();

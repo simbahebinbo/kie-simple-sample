@@ -1,7 +1,8 @@
 package com.sample
 
-import java.util.*
-import com.sample.*
+import com.sample.Fire;
+import com.sample.Room;
+import com.sample.Sprinkler;
 
 rule "When there is a fire turn on the sprinkler"
 when

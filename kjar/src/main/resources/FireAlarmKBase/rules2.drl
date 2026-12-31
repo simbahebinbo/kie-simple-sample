@@ -1,7 +1,7 @@
 package com.sample
 
-import java.util.*
-import com.sample.*
+import com.sample.Fire;
+import com.sample.Sprinkler;
 
 rule "Raise the alarm when we have one or more fires"
 when
